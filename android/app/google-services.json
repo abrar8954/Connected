@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "474730672909",
+    "project_id": "connectedapp-2d030",
+    "storage_bucket": "connectedapp-2d030.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:474730672909:android:d48b08c29f339d65bf3644",
+        "android_client_info": {
+          "package_name": "com.connected"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpix1tbTEb4TtpBJ9CcAVete3WeSpX8M0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

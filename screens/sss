@@ -1,0 +1,63 @@
+  let renderBubble = (props) => {
+       return (
+
+      <View style={{ width: '100%', }}>
+        <View style={{ paddingVertical: 4, }}>
+          <Bubble
+            {...props}
+            wrapperStyle={{
+              left: {
+                backgroundColor: "#fff",
+                             },
+              right: {
+                backgroundColor: "#E7FFDB",
+              }
+            }}
+            textStyle={{
+              right: {
+                color: "#000",
+              },
+              left: {
+                color: "#000"
+              }
+            }}
+            
+            onPress={(c, msg) => {
+              console.log(msg._id, 'msgonpress----------------------------->');
+
+
+            }}
+
+          />
+                  </View>
+        {
+          condition ?
+            <View style={{ position: 'absolute', backgroundColor: '#A6D0DE', width: '100%', height: '100%', opacity: 0.5, bottom: 0 }} />
+            : <></>
+        }
+        {
+          condition ?
+            <View style={{ backgroundColor: '#fff', height: 55, width: 250, position: 'absolute', bottom: 46, borderRadius: 38, flexDirection: 'row', justifyContent: 'center', alignItems: 'center', gap: 10, right: props.currentMessage.user._id === auth().currentUser.phoneNumber ? 0 : '' }}>
+
+
+              {
+                emojis.map((item) => (
+
+                  <TouchableOpacity onPress={() => {
+                   
+                  }}>
+                    <Text style={{ fontSize: 24, color: '#fff' }}>{item.emoji}</Text>
+                  </TouchableOpacity>
+                ))
+              }
+            </View>
+            :
+            <></>
+        }
+
+
+      </View>
+
+
+    );
+  };
